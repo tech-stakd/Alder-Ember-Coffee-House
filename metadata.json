@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Ember Coffee House",
+  "description": "Handcrafted specialty coffee, fresh artisan bakery, online ordering, and owner operations dashboard for a modern American cafe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
